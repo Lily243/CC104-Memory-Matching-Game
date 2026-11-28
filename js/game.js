@@ -4,7 +4,7 @@ const cardValues = [
     "🍇", "🍇",
     "🍒", "🍒",
     "⭐", "⭐",
-    "🐱", "🐱"
+    "🍊", "🍊"
 ];
 
 function shuffleCards(array) {
