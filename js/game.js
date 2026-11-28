@@ -35,6 +35,7 @@ let secondCard = null;
 let lockBoard = false;
 let moves = 0;
 let matches = 0;
+let mismatchTimer = null;
 
 function flipCard() {
     if (lockBoard) return;
@@ -68,7 +69,7 @@ function checkMatch() {
 
         matches++;
 
-        document.getElementById("matches").textContent = matches + "/6";
+        $("#matches").text(matches + "/6");
 
     if (matches === 6) {
         setTimeout(() => {
@@ -80,13 +81,14 @@ function checkMatch() {
     } else {
         lockBoard = true;
 
-        setTimeout(() => {
+        mismatchTimer = setTimeout(() => {
             firstCard.textContent = "?";
             secondCard.textContent = "?";
-
+            
             firstCard.classList.remove("flipped");
             secondCard.classList.remove("flipped");
-
+            
+            mismatchTimer = null;
             resetBoard();
         }, 1000);
     }
@@ -98,19 +100,27 @@ function resetBoard() {
     lockBoard = false;
 }
 
-cards.forEach(card => {
-    card.addEventListener("click", flipCard);
-});
+// Handle card clicks using jQuery
+$("#cardGrid").on("click", ".card", flipCard);
 
 displayCards();
 
 function restartGame() {
+
+    // Cancel the previous mismatch timer
+    if (mismatchTimer !== null) {
+        clearTimeout(mismatchTimer);
+        mismatchTimer = null;
+    }
+
+    // Reset game counters
     moves = 0;
     matches = 0;
 
-    document.getElementById("moves").textContent = moves;
-    document.getElementById("matches").textContent = matches + "/6";
+    $("#moves").text(moves);
+    $("#matches").text(matches + "/6");
 
+    // Reset the board
     resetBoard();
     displayCards();
 }

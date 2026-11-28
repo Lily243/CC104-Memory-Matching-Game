@@ -1,0 +1,86 @@
+# 🎮 Memory Matching Game
+
+## 📌 Project Description
+
+The **Memory Matching Game** is a simple and interactive card game developed using HTML, CSS, JavaScript, and jQuery.
+
+The objective of the game is to find and match all six pairs of identical cards. Players must remember the positions of the cards to complete the game with as few moves as possible.
+
+## 🎯 Project Objectives
+
+- To develop an interactive memory matching game.
+- To understand and apply JavaScript concepts such as arrays, functions, and conditional statements.
+- To use jQuery for handling user interactions.
+- To improve problem-solving and memory skills.
+- To practice teamwork and collaboration using GitHub.
+
+## 🕹️ How to Play
+
+1. Open the Memory Matching Game.
+2. Click any card to reveal its symbol.
+3. Click another card to find its matching pair.
+4. If the two cards match, they will remain visible.
+5. If they do not match, they will be hidden again after one second.
+6. Continue until all six pairs are matched.
+7. Click **Restart Game** if you want to start a new game.
+
+## ✨ Game Features
+
+- 12 memory cards representing 6 matching pairs.
+- Random card shuffling.
+- Interactive card-flipping animations.
+- Automatic matching detection.
+- Moves counter.
+- Matches counter.
+- Congratulations message when all pairs are matched.
+- Restart Game button.
+- Responsive layout for smaller screens.
+
+## 🛠️ Technologies Used
+
+- **HTML** – Provides the structure of the game.
+- **CSS** – Handles the design, colors, layout, and animations.
+- **JavaScript** – Controls the game logic, card shuffling, and matching system.
+- **jQuery** – Handles card click events and updates game counters.
+- **GitHub** – Used for version control and group collaboration.
+
+## 👥 Group Members and Contributions
+
+| Group Member | Assigned Contribution |
+|---|---|
+| ASICO_JIMUEL | HTML structure and card layout |
+| DE_VERA_ANDREI | CSS design and Bootstrap |
+| RAMOS_JR | JavaScript, arrays, shuffling, and matching algorithm |
+| CALUB_CYBELLE_HYACINTH | jQuery interactions, testing, GitHub, and documentation |
+
+## 🚀 How to Run the Game
+
+1. Clone or download this repository.
+2. Open the project folder.
+3. Open `index.html` using a web browser.
+4. Start playing the Memory Matching Game.
+
+**Note:** An internet connection is needed to load the jQuery library from its CDN.
+
+## 📂 Project Structure
+
+```text
+CC104-Memory-Matching-Game/
+│
+├── README.md
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+└── js/
+    └── game.js
+```
+
+## 📌 Repository
+
+GitHub Repository: https://github.com/Lily243/CC104-Memory-Matching-Game
+
+---
+
+**Developed as a group project for CC104.**
