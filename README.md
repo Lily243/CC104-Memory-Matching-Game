@@ -84,7 +84,7 @@ The objective of the game is to find and match all six pairs of identical cards.
 3. Open `index.html` using a web browser.
 4. Start playing the Memory Matching Game.
 
-**Note:** An internet connection is needed to load the jQuery library from its CDN.
+**Note:** No internet connection is required because the project includes local copies of jQuery and Bootstrap.
 
 ## 📂 Project Structure
 
@@ -95,6 +95,9 @@ CC104-Memory-Matching-Game/
 ├── index.html
 │
 ├── assets/
+│   ├── bootstrap.bundle.min.js
+│   ├── bootstrap.min.css
+│   ├── jquery.min.js
 │   ├── backgrounds/
 │   ├── cards/
 │   ├── icons/
@@ -106,8 +109,8 @@ CC104-Memory-Matching-Game/
 ├── css/
 │   └── style.css
 │
-├── js/
-│   └── game.js
+└── js/
+    └── game.js
 ```
 
 ## 📸 Game Screenshots
